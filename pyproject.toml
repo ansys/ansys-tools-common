@@ -68,8 +68,8 @@ dev = [
 doc = [
   "ansys-sphinx-theme[autoapi]==1.12.1",
   "example-httpserver-plugin",
-  "grpcio==1.85.1",
-  "grpcio-health-checking==1.85.1",
+  "grpcio==1.86.0",
+  "grpcio-health-checking==1.86.0",
   "matplotlib==3.11.2",
   "sphinx-click==6.2.0",
   "sphinx-copybutton==0.5.2",
@@ -77,13 +77,13 @@ doc = [
 ]
 tests = [
   "apprise>=2.0.1",
-  "cryptography==50.0.2",
-  "grpcio==1.85.1",
-  "grpcio-health-checking==1.85.1",
-  "hypothesis==6.170.14",
+  "cryptography==51.0.1",
+  "grpcio==1.86.0",
+  "grpcio-health-checking==1.86.0",
+  "hypothesis==6.170.28",
   "mypy==2.4.1",
-  "mypy-extensions==1.1.0",
-  "pyfakefs==6.3.1",
+  "mypy-extensions==1.2.0",
+  "pyfakefs==6.3.2",
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
 ]
