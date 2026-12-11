@@ -76,7 +76,7 @@ doc = [
 ]
 tests = [
   "apprise>=2.0.1",
-  "cryptography==51.0.0",
+  "cryptography==51.0.1",
   "grpcio==1.86.0",
   "grpcio-health-checking==1.86.0",
   "hypothesis==6.170.28",
