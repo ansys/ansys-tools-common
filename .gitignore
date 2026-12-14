@@ -182,3 +182,11 @@ cython_debug/
 doc/source/api
 .cov
 not_a_dir
+
+# Local vulnerability-check files (ansys-check-vulnerabilities)
+.vulnerability-check/
+.safety-ignore.yml
+requirements-for-safety.txt
+info_safety.json
+info_bandit.json
+info_uv_audit.log
