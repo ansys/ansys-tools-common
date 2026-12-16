@@ -185,6 +185,7 @@ not_a_dir
 
 # Local vulnerability-check files (ansys-check-vulnerabilities)
 .vulnerability-check/
+.ansys-check-vulnerabilities-*/
 .safety-ignore.yml
 requirements-for-safety.txt
 info_safety.json
