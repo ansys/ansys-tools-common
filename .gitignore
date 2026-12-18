@@ -191,3 +191,6 @@ requirements-for-safety.txt
 info_safety.json
 info_bandit.json
 info_uv_audit.log
+
+# Synopsys Autopilot local configuration
+.synopsys_autopilot/
