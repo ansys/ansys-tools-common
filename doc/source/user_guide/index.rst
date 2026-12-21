@@ -27,12 +27,12 @@ This section explains key concepts for implementing the tools in Ansys Common To
 
         Learn how to use the example downloader.
 
-    .. grid-item-card:: Local vulnerability-check setup
+    .. grid-item-card:: Local vulnerability checks
         :padding: 2 2 2 2
         :link: vulnerability_check
         :link-type: doc
 
-        Prepare files for local vulnerability checks.
+        Run local vulnerability checks in a fresh temporary workspace.
 
     .. grid-item-card:: Ansys exceptions
         :padding: 2 2 2 2
