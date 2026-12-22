@@ -15,4 +15,6 @@ s.P
 e.M
 terminate
 kill
+uv
+vulnerabilit
 xkcd
