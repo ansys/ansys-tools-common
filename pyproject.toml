@@ -79,7 +79,7 @@ tests = [
   "cryptography==51.0.1",
   "grpcio==1.86.1",
   "grpcio-health-checking==1.86.1",
-  "hypothesis==6.176.1",
+  "hypothesis==6.177.0",
   "mypy==2.5.0",
   "mypy-extensions==1.2.0",
   "pyfakefs==6.3.2",
